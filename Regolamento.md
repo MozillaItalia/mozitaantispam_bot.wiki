@@ -1,5 +1,5 @@
 # Regolamento
-Versione: 1.2 del 15-04-2018
+Versione: 1.2.1 del 06-09-2019
 ------------------------------
 **Indice**:
  - Cap.1 - Per iniziare
@@ -84,7 +84,7 @@ Per sbloccare un utente digitare in chat privata: "utente sblocca *USERID*".
 Se credi di essere stato bloccato per errore, puoi inviare una segnalazione tramite chat privata dal bot (<code>@mozita_antispam_bot</code>):
 
 1. Digita <code>/start</code> 
-1. Premi sul bottone <code>Segnala il possibile errore(da cambiare questo bottone)</code> del messaggio visualizzato
+1. Premi sul bottone <code>Segnala il possibile errore</code> del messaggio visualizzato
 
 Gli amministratori effettueranno tutte le dovute verifiche.
 
